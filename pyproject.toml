@@ -1,0 +1,24 @@
+[project]
+name = "projet-construction-sismique"
+version = "0.1.0"
+description = "Chaîne de validation de la période fondamentale d'un bâtiment R+3 en zone sismique, depuis la génération de données jusqu'aux graphiques de comparaison."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    { name = "Équipe Projet de construction sismique" },
+]
+dependencies = [
+    "numpy>=2.1",
+    "pandas>=2.2",
+    "scikit-learn>=1.6",
+    "matplotlib>=3.8",
+]
+
+[project.scripts]
+generate-dataset = "scripts.generate_dataset:main"
+train-regression = "scripts.regression_lineaire:main"
+plot-graphe = "scripts.generer_graphes:main"
+
+[build-system]
+requires = ["setuptools>=66.0", "wheel"]
+build-backend = "setuptools.build_meta"
